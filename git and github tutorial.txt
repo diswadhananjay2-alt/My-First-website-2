@@ -1,5 +1,32 @@
-What is Git
-What is Github
-History of Git
-difference between Git and Git
+git and github documentation
+what is git
+what is github
+difference between git and github
 commands:
+git --version
+git config --global user.name "username"
+git config --global user.email "email_address"
+git config  user.emailemail_address
+git init
+git status
+git add .
+git commit -m"name of the commit"
+git log/git log --oneline
+
+git branch 
+git branch (branch name)
+git switch branch name
+git merge branch name
+git branch -d branch name
+
+git stash
+git stash pop
+git stash list
+git restore --filename
+
+git tag -a version number -m "message"
+git tag version number
+
+git rebase main
+git clone repository address
+git push origin main
